@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="hero">
+            <h1>Anime Daily Feed</h1>
+            <p class="tagline">A bunch of anime legends accidentally found social media.</p>
+        </header>
+
+        <section class="form-section">
+            <form id="post-form">
+                <input type="text" id="post-title" placeholder="Post title">
+                <textarea id="post-content" placeholder="What happened today? Training arc? Villain attack? Convenience store snack review?"></textarea>
+                <button type="submit">Post Update</button>
+            </form>
+        </section>
+
+        <section class="feed-section">
+            <ul id="post-list"></ul>
+        </section>
+    </div>
+</body>
+</html>
